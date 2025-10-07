@@ -1,0 +1,39 @@
+
+/* === Ubuntu font overrides (auto-applied) === */
+@font-face {
+  font-family: "Ubuntu";
+  src: url("../fonts/Ubuntu-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  src: url("../fonts/Ubuntu-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Use your existing variables so no other code changes */
+:root {
+  --art-body-color: #261723;
+  --art-heading: "Ubuntu", sans-serif;
+  --art-heading-2: "Ubuntu", sans-serif;
+  --art-body-font: "Ubuntu", sans-serif;
+  --art-body-font-2: "Ubuntu", sans-serif;
+}
+
+/* Defaults: body = Medium, headings = Bold */
+body {
+  font-family: var(--art-body-font);
+  font-weight: 500;
+}
+
+h1, h2, h3, h4, h5, h6,
+.banner_title, .main-title, .hero-heading {
+  font-family: var(--art-heading);
+  font-weight: 700;
+}
+/* === End Ubuntu overrides === */
